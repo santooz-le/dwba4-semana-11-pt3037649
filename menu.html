@@ -69,25 +69,6 @@
       </div>
     </header>
 
-    <script>
-      // Marca item ativo olhando a URL da página "pai"
-      (function () {
-        try {
-          var path =
-            window.top && window.top.location && window.top.location.pathname
-              ? window.top.location.pathname
-              : window.location.pathname;
-          var page = path.split("/").pop() || "index.html";
-          var links = document.querySelectorAll(".menu__link");
-          links.forEach(function (a) {
-            var href = a.getAttribute("href");
-            if (!href || href === "#") return;
-            if (href === page || (page === "" && href === "index.html")) {
-              a.classList.add("is-active");
-            }
-          });
-        } catch (e) {}
-      })();
-    </script>
+
   </body>
 </html>
